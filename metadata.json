@@ -1,0 +1,6 @@
+{
+  "name": "Guía Interactiva IFE UTL",
+  "description": "Guía interactiva y pedagógica del Informe Final de Estadía (IFE) para estudiantes universitarios de la Universidad Tecnológica de León.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
